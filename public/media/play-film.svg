@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+    <rect width="1200" height="800" fill="#d9d9d1"/>
+    <path d="M0 620 L1200 300" stroke="#b64135" stroke-width="2" opacity=".35"/>
+    <circle cx="960" cy="180" r="190" fill="none" stroke="#b64135" stroke-width="2" opacity=".45"/>
+    <circle cx="960" cy="180" r="145" fill="none" stroke="#b64135" stroke-width="1" opacity=".35"/>
+    <path d="M820 180h280M960 40v280" stroke="#b64135" stroke-width="1" opacity=".35"/>
+    <text x="70" y="105" font-family="monospace" font-size="22" letter-spacing="5" fill="#b64135">EVERY FRAME HAS A JOB</text>
+    <text x="65" y="420" font-family="Arial,sans-serif" font-weight="bold" font-size="100" letter-spacing="-7" fill="#171714">FILMMAKING</text>
+    <text x="72" y="485" font-family="monospace" font-size="20" letter-spacing="5" fill="#b64135">CAMERA / EDIT / STORY</text>
+    <text x="1080" y="740" font-family="monospace" font-size="18" fill="#b64135">DK® / 2026</text>
+    <path d="M70 550h360" stroke="#b64135" stroke-width="5"/>
+    </svg>

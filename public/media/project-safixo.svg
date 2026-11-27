@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+    <rect width="1200" height="800" fill="#f0d7ce"/>
+    <path d="M0 620 L1200 300" stroke="#e53935" stroke-width="2" opacity=".35"/>
+    <circle cx="960" cy="180" r="190" fill="none" stroke="#e53935" stroke-width="2" opacity=".45"/>
+    <circle cx="960" cy="180" r="145" fill="none" stroke="#e53935" stroke-width="1" opacity=".35"/>
+    <path d="M820 180h280M960 40v280" stroke="#e53935" stroke-width="1" opacity=".35"/>
+    <text x="70" y="105" font-family="monospace" font-size="22" letter-spacing="5" fill="#e53935">SAFETY, ONE SCAN AWAY</text>
+    <text x="65" y="420" font-family="Arial,sans-serif" font-weight="bold" font-size="100" letter-spacing="-7" fill="#171714">SAFIXO</text>
+    <text x="72" y="485" font-family="monospace" font-size="20" letter-spacing="5" fill="#e53935">QR / VEHICLE / PEOPLE</text>
+    <text x="1080" y="740" font-family="monospace" font-size="18" fill="#e53935">DK® / 2026</text>
+    <path d="M70 550h360" stroke="#e53935" stroke-width="5"/>
+    </svg>

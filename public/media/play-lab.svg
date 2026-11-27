@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+    <rect width="1200" height="800" fill="#d7e0dc"/>
+    <path d="M0 620 L1200 300" stroke="#2e5a4c" stroke-width="2" opacity=".35"/>
+    <circle cx="960" cy="180" r="190" fill="none" stroke="#2e5a4c" stroke-width="2" opacity=".45"/>
+    <circle cx="960" cy="180" r="145" fill="none" stroke="#2e5a4c" stroke-width="1" opacity=".35"/>
+    <path d="M820 180h280M960 40v280" stroke="#2e5a4c" stroke-width="1" opacity=".35"/>
+    <text x="70" y="105" font-family="monospace" font-size="22" letter-spacing="5" fill="#2e5a4c">FOLLOW THE CURIOSITY</text>
+    <text x="65" y="420" font-family="Arial,sans-serif" font-weight="bold" font-size="100" letter-spacing="-7" fill="#171714">SIDE QUESTS</text>
+    <text x="72" y="485" font-family="monospace" font-size="20" letter-spacing="5" fill="#2e5a4c">IDEAS / EXPERIMENTS / PLAY</text>
+    <text x="1080" y="740" font-family="monospace" font-size="18" fill="#2e5a4c">DK® / 2026</text>
+    <path d="M70 550h360" stroke="#2e5a4c" stroke-width="5"/>
+    </svg>

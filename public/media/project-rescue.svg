@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+    <rect width="1200" height="800" fill="#e9dfb9"/>
+    <path d="M0 620 L1200 300" stroke="#a66b19" stroke-width="2" opacity=".35"/>
+    <circle cx="960" cy="180" r="190" fill="none" stroke="#a66b19" stroke-width="2" opacity=".45"/>
+    <circle cx="960" cy="180" r="145" fill="none" stroke="#a66b19" stroke-width="1" opacity=".35"/>
+    <path d="M820 180h280M960 40v280" stroke="#a66b19" stroke-width="1" opacity=".35"/>
+    <text x="70" y="105" font-family="monospace" font-size="22" letter-spacing="5" fill="#a66b19">FIND HELP. FIND A WAY.</text>
+    <text x="65" y="420" font-family="Arial,sans-serif" font-weight="bold" font-size="100" letter-spacing="-7" fill="#171714">RESCUE MAP</text>
+    <text x="72" y="485" font-family="monospace" font-size="20" letter-spacing="5" fill="#a66b19">LOCAL / EMERGENCY / RESOURCES</text>
+    <text x="1080" y="740" font-family="monospace" font-size="18" fill="#a66b19">DK® / 2026</text>
+    <path d="M70 550h360" stroke="#a66b19" stroke-width="5"/>
+    </svg>

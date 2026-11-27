@@ -1,0 +1,9 @@
+.intro-sequence{position:fixed;inset:0;z-index:5000;background:#171613;display:flex;align-items:center;justify-content:center;overflow:hidden;animation:introCurtainIn .45s ease both}
+.intro-sequence-video{width:100%;height:100%;object-fit:contain;background:#171613}
+.intro-sequence-footer{position:absolute;left:5vw;right:5vw;bottom:28px;display:flex;align-items:center;justify-content:space-between;color:rgba(244,241,233,.62);font:9px var(--mono);letter-spacing:.13em}
+.intro-sequence-footer button{border:1px solid rgba(244,241,233,.4);background:rgba(23,22,19,.4);color:var(--paper);padding:10px 13px;font:9px var(--mono);letter-spacing:.1em;cursor:pointer!important;transition:background .2s,border-color .2s}
+.intro-sequence-footer button:hover{background:var(--red);border-color:var(--red)}
+body.intro-sequence-open{overflow:hidden}
+@keyframes introCurtainIn{from{opacity:0}to{opacity:1}}
+@media(max-width:560px){.intro-sequence-footer{bottom:18px;font-size:7px}.intro-sequence-footer button{font-size:8px;padding:9px 10px}}
+@media(prefers-reduced-motion:reduce){.intro-sequence{animation:none}}
